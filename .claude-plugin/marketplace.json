@@ -1,0 +1,12 @@
+{
+  "name": "traverta",
+  "description": "Website measurement tools by TRAVERTA.",
+  "owner": { "name": "TRAVERTA", "url": "https://traverta.dev" },
+  "plugins": [
+    {
+      "name": "touchstone",
+      "source": "./",
+      "description": "Measure a public website, fix what fails in your code, and measure again."
+    }
+  ]
+}

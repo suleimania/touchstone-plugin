@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "touchstone": { "type": "http", "url": "https://traverta.dev/api/mcp" }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "touchstone",
+  "version": "1.0.0",
+  "description": "Measure a public website with TouchStone, fix what fails in your code, and measure again: one score, eight layers and a fix list.",
+  "author": { "name": "TRAVERTA", "url": "https://traverta.dev" },
+  "homepage": "https://traverta.dev/en/touchstone-mcp",
+  "license": "MIT",
+  "keywords": ["website", "audit", "accessibility", "security", "seo", "performance", "mcp"]
+}
